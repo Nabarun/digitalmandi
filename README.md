@@ -19,3 +19,16 @@ It is not yet a full production operations app.
 - `npm run build` — create production build
 - `npm run lint` — run ESLint
 - `npm run preview` — preview production build locally
+
+## Docker deployment
+
+Build and run with Docker Compose:
+
+```bash
+docker compose up -d --build
+```
+
+This exposes the container on:
+- `http://localhost:4321`
+
+For nginx path-based routing, proxy `/digitalmandi/` to the container and keep the app built with Vite base `/digitalmandi/`.
